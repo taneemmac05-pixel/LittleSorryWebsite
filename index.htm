@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Something For You ♡</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff0f3;
+    font-family: Georgia, serif;
+    color: #694c59;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 620px;
+    background: #fffafb;
+    padding: 40px 28px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(145, 79, 101, 0.12);
+}
+
+h1 {
+    color: #a45e78;
+    font-size: 30px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.heart {
+    color: #d9829d;
+    font-size: 30px;
+    margin: 15px;
+}
+
+button {
+    background: #d9829d;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 18px;
+    font-family: Georgia, serif;
+}
+
+button:hover {
+    background: #bd6e89;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.letter {
+    text-align: left;
+    white-space: pre-line;
+    line-height: 1.9;
+    margin-top: 25px;
+}
+
+.final-message {
+    white-space: pre-line;
+    line-height: 1.9;
+    margin-top: 25px;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(75, 43, 57, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 10;
+}
+
+.modal-content {
+    background: #fffafb;
+    border-radius: 20px;
+    padding: 25px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.modal-content img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #ad8796;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <section id="welcome">
+        
+        <h1>Hey, Nerdy... 🤧</h1>
+        <p>I made a little something for you.</p>
+        
+        <p>Will you give me a little moment? 😶‍🌫️</p>
+
+        <button onclick="openPhoto('first')">
+            Open my message ♡
+        </button>
+    </section>
+
+    <section id="letterSection" class="hidden">
+        <div class="heart">♡</div>
+        <h1>A little apology...</h1>
+
+        <div class="letter">I'm sorry for whatever happened last night. Not because I felt what I felt, but because of how things turned out between us.
+
+I felt a little insecure (okay, I'm lying here, I felt bohot zyada insecure) knowing that there was someone else in your life who once made you feel the same way you told me I did.
+
+Remember when you proposed to me and said that I was the most beautiful girl ever born? I held onto those words so dearly because I genuinely thought I was the only girl who had ever made you feel that way.
+
+So when you said that you had felt the same about someone else in the past, I don't know, something just felt different. I suddenly felt like maybe I wasn't as special as I thought I was, like there was nothing entirely new or different about what I brought into your life.
+
+I know you had a life before me, and I'm not blaming you for that. I know I can't change your past, nor do I want to. I guess I just wanted to believe that what we have is something special in its own little way, something that belongs only to us.
+
+But what made me feel even worse after last night was thinking that I might have made you feel like I was questioning or making fun of your love for me. I wasn't. I never wanted to make you feel that way, and I'm genuinely sorry if my words made you feel that your love wasn't enough for me.
+
+I couldn't sleep properly last night, and I've been feeling so bad about everything. Not just because I got hurt, but because I hate that we ended up like this and I'm finding it difficult to talk to you normally again.
+
+I don't want this little argument to make you question how much I value your love. I do. More than I probably manage to express sometimes.
+
+I'm sorry for the way things turned out. I hope you understand that behind that stupid question was just a girl who wanted a little reassurance that she was special to someone she loves so much.
+
+That's all. </div>
+
+        <button onclick="openPhoto('final')">
+            One last thing... 
+        </button>
+    </section>
+
+    <section id="finalSection" class="hidden">
+        <h1>One last thing...</h1>
+
+        <div class="final-message">
+
+Made with love & Java.(okay thats a long story)😮‍💨
+
+And lastly, this is my little effort for you (not that I'm counting, hehe).
+
+I actually spent all this time learning Java from scratch just to make this little java gui program for you. But then I remembered that your PC isn't working and you can't run Java code on your phone. So, at the very last moment, I decided to recreate the exact same thing as a website instead, so you could actually open it on your phone and experience it.'
+
+I'm still a beginner, so it might not be perfect, but I put a lot of love, effort.
+I hope it makes you smile, even if just a tiny bit.☺️
+
+— your beginner programmer gf 😝</div>
+
+        <div class="heart">♡</div>
+        <button onclick="this.innerText='That\'s all from me ♡';">
+            That's all from me 🫶🏻
+        </button>
+    </section>
+
+    <footer>Made with lots offff love </footer>
+
+</div>
+
+<div id="photoModal" class="modal hidden">
+    <div class="modal-content">
+        <h2>A little memory 🫠</h2>
+
+        <img src="photos/our_photo.jpeg"
+             alt="Our little illustration">
+
+        <p>You're my favourite person.. without you my day feels incomplete🤧</p>
+
+        <button onclick="continueMessage()">
+            Continue ♡
+        </button>
+    </div>
+</div>
+
+<script>
+let currentStep = "";
+
+function openPhoto(step) {
+    currentStep = step;
+    document.getElementById("photoModal").classList.remove("hidden");
+}
+
+function continueMessage() {
+    document.getElementById("photoModal").classList.add("hidden");
+
+    if (currentStep === "first") {
+        document.getElementById("welcome").classList.add("hidden");
+        document.getElementById("letterSection").classList.remove("hidden");
+    }
+
+    if (currentStep === "final") {
+        document.getElementById("letterSection").classList.add("hidden");
+        document.getElementById("finalSection").classList.remove("hidden");
+    }
+}
+</script>
+
+</body>
+</html>
