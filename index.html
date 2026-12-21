@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -79,6 +80,7 @@ button:hover {
     white-space: pre-line;
     line-height: 1.9;
     margin-top: 25px;
+    text-align: left;
 }
 
 .modal {
@@ -123,6 +125,15 @@ footer {
     h1 {
         font-size: 25px;
     }
+
+    .letter,
+    .final-message {
+        font-size: 14px;
+    }
+
+    button {
+        max-width: 100%;
+    }
 }
 </style>
 </head>
@@ -132,19 +143,28 @@ footer {
 <div class="container">
 
     <section id="welcome">
-        
+
+        <div class="heart">♡</div>
+
         <h1>Hey, Nerdy... 🤧</h1>
+
         <p>I made a little something for you.</p>
-        
+
+        <div class="heart">♡</div>
+
         <p>Will you give me a little moment? 😶‍🌫️</p>
 
         <button onclick="openPhoto('first')">
             Open my message ♡
         </button>
+
     </section>
 
+
     <section id="letterSection" class="hidden">
+
         <div class="heart">♡</div>
+
         <h1>A little apology...</h1>
 
         <div class="letter">I'm sorry for whatever happened last night. Not because I felt what I felt, but because of how things turned out between us.
@@ -165,75 +185,106 @@ I don't want this little argument to make you question how much I value your lov
 
 I'm sorry for the way things turned out. I hope you understand that behind that stupid question was just a girl who wanted a little reassurance that she was special to someone she loves so much.
 
-That's all. </div>
+That's all.</div>
 
         <button onclick="openPhoto('final')">
-            One last thing... 
+            One last thing... ♡
         </button>
+
     </section>
 
+
     <section id="finalSection" class="hidden">
+
+        <div class="heart">♡</div>
+
         <h1>One last thing...</h1>
 
-        <div class="final-message">
-
-Made with love & Java.(okay thats a long story)😮‍💨
+        <div class="final-message">Made with love & Java. (Okay, that's a long story) 😮‍💨
 
 And lastly, this is my little effort for you (not that I'm counting, hehe).
 
-I actually spent all this time learning Java from scratch just to make this little java gui program for you. But then I remembered that your PC isn't working and you can't run Java code on your phone. So, at the very last moment, I decided to recreate the exact same thing as a website instead, so you could actually open it on your phone and experience it.'
+I actually spent all this time learning Java from scratch just to make this little Java GUI program for you. But then I remembered that your PC isn't working and you can't run Java code on your phone. So, at the very last moment, I decided to recreate the exact same thing as a website instead, so you could actually open it on your phone and experience it.
 
-I'm still a beginner, so it might not be perfect, but I put a lot of love, effort.
-I hope it makes you smile, even if just a tiny bit.☺️
+I'm still a beginner, so it might not be perfect, but I put a lot of love and effort into it.
+
+I hope it makes you smile, even if just a tiny bit. ☺️
 
 — your beginner programmer gf 😝</div>
 
         <div class="heart">♡</div>
-        <button onclick="this.innerText='That\'s all from me ♡';">
+
+        <button onclick="this.innerText='That\\'s all from me ♡';">
             That's all from me 🫶🏻
         </button>
+
     </section>
 
-    <footer>Made with lots offff love </footer>
+    <footer>Made with lots offff love ♡</footer>
 
 </div>
 
+
 <div id="photoModal" class="modal hidden">
+
     <div class="modal-content">
+
         <h2>A little memory 🫠</h2>
 
-        <img src="photos/our_photo.jpeg"
+        <img src="our_photo.jpeg"
              alt="Our little illustration">
 
-        <p>You're my favourite person.. without you my day feels incomplete🤧</p>
+        <p>You're my favourite person.. without you my day feels incomplete 🤧</p>
 
         <button onclick="continueMessage()">
             Continue ♡
         </button>
+
     </div>
+
 </div>
 
+
 <script>
+
 let currentStep = "";
 
 function openPhoto(step) {
     currentStep = step;
-    document.getElementById("photoModal").classList.remove("hidden");
+
+    document.getElementById("photoModal")
+        .classList.remove("hidden");
 }
 
 function continueMessage() {
-    document.getElementById("photoModal").classList.add("hidden");
+
+    document.getElementById("photoModal")
+        .classList.add("hidden");
 
     if (currentStep === "first") {
-        document.getElementById("welcome").classList.add("hidden");
-        document.getElementById("letterSection").classList.remove("hidden");
+
+        document.getElementById("welcome")
+            .classList.add("hidden");
+
+        document.getElementById("letterSection")
+            .classList.remove("hidden");
     }
 
     if (currentStep === "final") {
-        document.getElementById("letterSection").classList.add("hidden");
-        document.getElementById("finalSection").classList.remove("hidden");
+
+        document.getElementById("letterSection")
+            .classList.add("hidden");
+
+        document.getElementById("finalSection")
+            .classList.remove("hidden");
     }
 }
+
+</script>
+
+</body>
+</html>
+
 </script>
 
 </body>
